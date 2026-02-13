@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MoviesApp</string>
+    <string name="str_listScreen">Movie List</string>
+    <string name="str_detailScreen">Movie Details</string>
+    <string name="str_error_no_internet">No internet connection</string>
+    <string name="str_release">Release: %1$s</string>
+</resources>
